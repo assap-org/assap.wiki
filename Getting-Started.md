@@ -1,0 +1,1 @@
+You can follow the instructions to get a copy of the project and run it on your local machine.
